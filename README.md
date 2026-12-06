@@ -66,7 +66,7 @@
 
 #### Вариант 1: Скачать готовый релиз (рекомендуется)
 
-1. Перейдите в [Releases](https://github.com/HeBECT/kenshi-trade-map/releases)
+1. Перейдите в [Releases](https://github.com/Vestevi/kenshi-trade-map/releases)
 2. Скачайте последнюю версию для вашей ОС
 3. Распакуйте архив
 4. Запустите `kenshi-trade-map.exe` (Windows) или `kenshi-trade-map` (Linux/macOS)
@@ -335,8 +335,8 @@ cargo fmt
 
 ## 📞 Контакты
 
-- **GitHub Issues:** [Создать issue](https://github.com/HeBECT/kenshi-trade-map/issues)
-- **Discussions:** [Обсуждения](https://github.com/HeBECT/kenshi-trade-map/discussions)
+- **GitHub Issues:** [Создать issue](https://github.com/Vestevi/kenshi-trade-map/issues)
+- **Discussions:** [Обсуждения](https://github.com/Vestevi/kenshi-trade-map/discussions)
 
 ## 🌟 Поддержите проект
 
@@ -422,7 +422,7 @@ An interactive trade route map for the game **Kenshi** with support for creating
 
 #### Option 1: Download a Ready Release (Recommended)
 
-1. Go to [Releases](https://github.com/HeBECT/kenshi-trade-map/releases)
+1. Go to [Releases](https://github.com/Vestevi/kenshi-trade-map/releases)
 2. Download the latest version for your OS
 3. Extract the archive
 4. Run `kenshi-trade-map.exe` (Windows) or `kenshi-trade-map` (Linux/macOS)
@@ -693,8 +693,8 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 
 ## 📞 Contacts
 
-- **GitHub Issues:** [Create issue](https://github.com/HeBECT/kenshi-trade-map/issues)
-- **Discussions:** [Discussions](https://github.com/HeBECT/kenshi-trade-map/discussions)
+- **GitHub Issues:** [Create issue](https://github.com/Vestevi/kenshi-trade-map/issues)
+- **Discussions:** [Discussions](https://github.com/Vestevi/kenshi-trade-map/discussions)
 
 ## 🌟 Support the Project
 
